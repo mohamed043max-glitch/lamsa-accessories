@@ -26,7 +26,11 @@ export function ProductCard({ product, priority = false }: ProductCardProps): Re
           sizes="(max-width: 640px) 32vw, (max-width: 1100px) 24vw, 260px"
         />
         {product.badge !== undefined && <span className="card-badge">{product.badge}</span>}
-        {discount !== null && <span className="card-discount">−{discount}٪</span>}
+        {discount !== null && (
+          <span className="card-discount" dir="ltr">
+            -{discount}%
+          </span>
+        )}
         {!product.inStock && <span className="card-out">خلص</span>}
       </Link>
 
