@@ -621,6 +621,8 @@ p {
 .card-discount.big {
   inset-block-start: 14px;
   inset-inline-start: 14px;
+  inset-inline-end: auto;
+  width: auto;
   font-size: 13px;
   padding: 5px 14px;
 }
@@ -1213,7 +1215,8 @@ p {
 
 /* ---------- wider screens ---------- */
 @media (max-width: 639px) {
-  .card-badge {
+  .card-badge,
+  .old-price {
     display: none;
   }
   .card-discount {

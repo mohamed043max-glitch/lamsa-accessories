@@ -1,13 +1,16 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useCart } from "./CartProvider";
 import { categories } from "@/lib/products";
 
 export function Header(): React.ReactNode {
   const { totals, openCart } = useCart();
+  const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
+  const solid = pathname !== "/" || scrolled;
 
   useEffect(() => {
     const onScroll = (): void => setScrolled(window.scrollY > 24);
@@ -17,7 +20,7 @@ export function Header(): React.ReactNode {
   }, []);
 
   return (
-    <header className={scrolled ? "site-header is-scrolled" : "site-header"}>
+    <header className={solid ? "site-header is-scrolled" : "site-header"}>
       <div className="shell header-inner">
         <Link href="/" className="brand" aria-label="لمسة، الصفحة الرئيسية">
           <span className="brand-mark" aria-hidden="true">
