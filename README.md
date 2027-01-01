@@ -1,5 +1,7 @@
 # لمسة · Lamsa Accessories
 
+**Live:** https://lamsa-accessories.vercel.app
+
 متجر إكسسوارات عربي (RTL) مبني بـ **Next.js 16 + TypeScript**، كصفحة واحدة قوية
 وصفحة منتج لكل قطعة. الموقع بالكامل ثابت (static export) ويُنشر على أي استضافة مجانية.
 
